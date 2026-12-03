@@ -10,10 +10,8 @@ wall.yVelocity = 0;
 wall.width = 100;
 wall.height = 100;
 
-/*wall.updateCoordinates = function() {
-    wall.x += this.xVelocity * global.deltaTime;
-    wall.y += this.yVelocity * global.deltaTime;
-};*/
+wall.updateCoordinates = function() {
+};
 
 wall.draw = function () {
     global.ctx.fillStyle = "#ff0000";
